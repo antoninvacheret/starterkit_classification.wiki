@@ -12,8 +12,8 @@ This wiki contains links to all the content presented at the SoLid starterkit. T
 
 # Pages/files demonstrating external tools
 
-- [Plotting with Matplotlib](mpl_examples)
-- Using Scikit learn
+- Plotting with Matplotlib
+- [Using Scikit learn](https://scikit-learn.org/stable/)
 
 
 ## Software Dependencies 
