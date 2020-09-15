@@ -1,14 +1,20 @@
 ***
 
-# Welcome
+## Welcome
 
 This wiki contains links to all the content presented at the SoLid starterkit. The content was designed originally by Dan Saunders. The ai of this tutorial is to get first hand on data analysis using SoLid detector features (or variates) to solve a typical signal/background classification problem. 
 
-## [Quick IBD Analysis] (ex_quickIBDanalysis)
+# [Quick IBD Analysis] (ex_quickIBDanalysis)
 
     - Perform a simplified version of the IBD analysis in python (no ROOT). 
     - Learn about python based tools that can make analysis tasks simpler.
     - Implement machine learning algorithms using Scikit learn for background reduction. 
+
+# Pages/files demonstrating external tools
+
+- [Plotting with Matplotlib](mpl_examples)
+- Using Scikit learn
+
 
 ## Software Dependencies 
 
