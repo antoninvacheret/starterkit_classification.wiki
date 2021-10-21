@@ -1,18 +1,16 @@
-# Quick IBD Analysis Exercise (Long)
+# Antineutrino classification Exercise
 
 Page summary:
 
-[TOC]
-
-This exercise involves repeating a simple version of the IBD analysis that was conducted at SM1. The exercise is done exclusively in Python, without using any ROOT libraries, with the aim of introducing new tools for use in analysis. Note: those already familiar with the IBD analysis may find the beginning of the exercise easy. 
+This exercise involves repeating a simple version of the IBD analysis that was conducted with the first SoLid experiment detector module SM1. This exercise is done exclusively in Python, without using any ROOT libraries and with the aim of introducing the basic classification tools and techniques that are use in most classification problems. 
 
 ## Learning outcomes
 
-* Familiarity with IBD signal and background rates and shapes.
+* Familiarity with experimental Inverse beta decay (IBD) signal and background rates and shapes.
 
 * Plotting techniques using Matplotlib.
 
-* (Advanced) Implementing machine learning techniques using Scikit learn. 
+* Implementing machine learning techniques using Scikit learn and comparing to simple cut and count analysis. 
 
 ## Preliminaries 
 
